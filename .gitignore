@@ -1,0 +1,16 @@
+# Datos del curso: NO se suben (enunciado E3)
+base_E3/
+*.zip
+Desafio 4/
+Desafio 5/
+Desafio 6/
+*.csv
+!metricas_E3.csv
+# Salidas, enunciados y entregables que van a Webcursos
+salida*/
+*.pdf
+*.html
+entrega_E3.txt
+.Rhistory
+.RData
+probar_mi_E3.R.txt

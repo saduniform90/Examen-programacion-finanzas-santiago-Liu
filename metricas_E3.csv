@@ -1,0 +1,31 @@
+metrica,desafio,definicion
+N_DIAS,D4,igual que en el D4 (parametros_riesgo.csv)
+RET_ACUM,D4,igual que en el D4
+VAR_HIST,D4,igual que en el D4
+ES_HIST,D4,igual que en el D4
+VAR_NORMAL,D4,igual que en el D4
+ES_NORMAL,D4,igual que en el D4
+BT_INCUMPL_HIST,D4,igual que en el D4
+KUPIEC_PVALOR,D4,igual que en el D4
+CHRIST_PVALOR_CC,D4,igual que en el D4
+BETA_MERCADO,D4,igual que en el D4
+R_T,D5,igual que en el D5 (parametros_D5.csv; tasas_mercado.csv; bonos_fondo.csv)
+Q_DIVIDENDOS,D5,igual que en el D5
+SIGMA_HIST,D5,igual que en el D5
+BS_PUT,D5,igual que en el D5
+PUT_DELTA,D5,igual que en el D5
+COLLAR_K_CALL,D5,igual que en el D5
+VALOR_BONOS,D5,igual que en el D5
+DURACION_MOD,D5,igual que en el D5
+CONVEXIDAD,D5,igual que en el D5
+CAMBIO_SHOCK_REAL,D5,igual que en el D5
+T_CLASICO,D6,igual que en el D6 (parametros_D6.csv; tbill_3m.csv)
+T_NW,D6,igual que en el D6
+ALFA_ANUAL,D6,igual que en el D6
+T_ALFA_NW,D6,igual que en el D6
+GARCH_ALFA,D6,igual que en el D6
+GARCH_BETA,D6,igual que en el D6
+QLIKE_HIST,D6,igual que en el D6
+QLIKE_EWMA,D6,igual que en el D6
+QLIKE_GARCH,D6,igual que en el D6
+MEJOR_MODELO,D6,igual que en el D6
